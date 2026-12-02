@@ -7,7 +7,7 @@ about:
   latestVersion: "mystmd@1.15.0"
   latestRelease: "mystmd@1.15.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-01T19:28:59Z
+  collectedAt: 2026-12-02T23:18:39Z
 timeline:
   created: 2020-07-21
   lastCommit: 2026-12-01
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2026-12-01
   lastPrerelease: 
 popularity:
-  star: 538
+  star: 539
   watcher: 13
   fork: 193
   release: 123
@@ -36,47 +36,47 @@ language:
 totalBytes: 2812857
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 4
     mergedPR: 25
     openPR: 12
-    closedIssue: 4
+    closedIssue: 3
     openIssue: 9
     commit: 33
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 4
     mergedPR: 36
     openPR: 17
     closedIssue: 9
-    openIssue: 23
+    openIssue: 22
     commit: 52
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 5
-    mergedPR: 48
+    mergedPR: 47
     openPR: 25
     closedIssue: 10
     openIssue: 31
     commit: 64
   last180d:
-    since: 2026-06-04
-    release: 7
-    mergedPR: 89
-    openPR: 36
-    closedIssue: 23
+    since: 2026-06-05
+    release: 6
+    mergedPR: 86
+    openPR: 35
+    closedIssue: 22
     openIssue: 75
     commit: 99
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 14
-    mergedPR: 203
+    mergedPR: 201
     openPR: 39
-    closedIssue: 85
+    closedIssue: 84
     openIssue: 192
     commit: 221
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 32
     mergedPR: 508
     openPR: 50
@@ -92,7 +92,7 @@ total:
   commit: 4055
 ---
 path: /home/runner/.x-repo/github.com/jupyter-book/mystmd
-collectedAt: 2026-12-01T19:29:07Z
+collectedAt: 2026-12-02T23:18:47Z
 loc:
   TypeScript:
     code: 71820
