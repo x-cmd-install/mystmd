@@ -37,7 +37,7 @@ Total: **176,281** lines of code across **1090** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 539 · **Forks**: 193 · **Open issues**: 1,417 · **Contributors**: 99
+- **Stars**: 539 · **Forks**: 192 · **Open issues**: 1,417 · **Contributors**: 99
 
 ## Totals (cumulative)
 
@@ -47,12 +47,20 @@ Total: **176,281** lines of code across **1090** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 3 | 20 | 11 | 3 | 6 | 33 |
-| last60d | 2026-10-06 | 4 | 36 | 18 | 9 | 20 | 52 |
-| 90d | 2026-09-06 | 5 | 47 | 26 | 10 | 31 | 64 |
-| last180d | 2026-06-08 | 5 | 85 | 36 | 22 | 74 | 99 |
-| 360d | 2025-12-10 | 14 | 199 | 40 | 82 | 188 | 221 |
-| last720d | 2024-12-15 | 32 | 508 | 51 | 235 | 458 | 545 |
+| 30d | 2026-11-06 | 3 | 19 | 8 | 3 | 6 | 0 |
+| last60d | 2026-10-07 | 4 | 36 | 18 | 9 | 20 | 0 |
+| 90d | 2026-09-07 | 5 | 47 | 26 | 10 | 31 | 0 |
+| last180d | 2026-06-09 | 5 | 83 | 36 | 22 | 73 | 0 |
+| 360d | 2025-12-11 | 13 | 197 | 40 | 81 | 187 | 0 |
+| last720d | 2024-12-16 | 32 | 508 | 51 | 235 | 458 | 545 |
+
+## Distribution status
+
+Reported by **8** distros on [repology.org](https://repology.org/project/mystmd). **1** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `1.12.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -63,4 +71,4 @@ Install metadata for mystmd lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:24:55Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:48:19Z._
