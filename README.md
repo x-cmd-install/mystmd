@@ -47,12 +47,12 @@ Total: **176,295** lines of code across **1090** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 2 | 8 | 7 | 2 | 5 | 16 |
-| last60d | 2026-10-16 | 4 | 35 | 14 | 10 | 19 | 45 |
-| 90d | 2026-09-16 | 5 | 46 | 27 | 11 | 30 | 60 |
-| last180d | 2026-06-18 | 5 | 74 | 37 | 20 | 60 | 88 |
-| 360d | 2025-12-20 | 13 | 193 | 41 | 78 | 181 | 216 |
-| last720d | 2024-12-25 | 32 | 510 | 51 | 235 | 455 | 547 |
+| 30d | 2026-11-16 | 2 | 7 | 7 | 2 | 5 | 16 |
+| last60d | 2026-10-17 | 4 | 35 | 14 | 10 | 19 | 45 |
+| 90d | 2026-09-17 | 5 | 46 | 27 | 11 | 27 | 60 |
+| last180d | 2026-06-19 | 5 | 73 | 37 | 20 | 58 | 88 |
+| 360d | 2025-12-21 | 13 | 193 | 41 | 78 | 181 | 216 |
+| last720d | 2024-12-26 | 32 | 510 | 51 | 235 | 455 | 547 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for mystmd lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:42:05Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:16:41Z._
