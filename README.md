@@ -37,7 +37,7 @@ Total: **176,295** lines of code across **1090** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 540 · **Forks**: 195 · **Open issues**: 1,418 · **Contributors**: 100
+- **Stars**: 540 · **Forks**: 196 · **Open issues**: 1,418 · **Contributors**: 100
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **176,295** lines of code across **1090** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 2 | 7 | 7 | 2 | 4 | 16 |
-| last60d | 2026-10-18 | 4 | 35 | 14 | 10 | 12 | 45 |
-| 90d | 2026-09-18 | 5 | 46 | 27 | 11 | 27 | 60 |
-| last180d | 2026-06-20 | 5 | 73 | 37 | 20 | 58 | 88 |
-| 360d | 2025-12-22 | 13 | 193 | 41 | 78 | 181 | 216 |
-| last720d | 2024-12-27 | 32 | 510 | 51 | 235 | 455 | 547 |
+| 30d | 2026-11-18 | 2 | 7 | 7 | 2 | 4 | 16 |
+| last60d | 2026-10-19 | 4 | 35 | 14 | 10 | 12 | 45 |
+| 90d | 2026-09-19 | 5 | 46 | 26 | 11 | 27 | 60 |
+| last180d | 2026-06-21 | 5 | 73 | 37 | 20 | 58 | 88 |
+| 360d | 2025-12-23 | 13 | 192 | 41 | 78 | 181 | 216 |
+| last720d | 2024-12-28 | 32 | 509 | 51 | 234 | 455 | 547 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for mystmd lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T08:23:01Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:20:57Z._
