@@ -88,3 +88,16 @@
     - tbutter@gmail.com
   licenses:
     - MIT
+- repo: vaur
+  srcname: mystmd
+  binname: mystmd
+  visiblename: mystmd
+  version: 1.13.0
+  origversion: 1.13.0-1
+  status: newest
+  summary: Command line tools for working with MyST Markdown
+  maintainers:
+    - carlosal1015@aur
+    - pabryan@aur
+  licenses:
+    - MIT
