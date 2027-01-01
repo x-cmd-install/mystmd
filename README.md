@@ -37,30 +37,22 @@ Total: **176,295** lines of code across **1090** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 541 · **Forks**: 205 · **Open issues**: 1,419 · **Contributors**: 100
+- **Stars**: 541 · **Forks**: 205 · **Open issues**: 1,421 · **Contributors**: 100
 
 ## Totals (cumulative)
 
-- **Releases**: 123 · **Merged PRs**: 1405 · **Open PRs**: 63 · **Closed issues**: 608 · **Open issues**: 811 · **Commits**: 4057
+- **Releases**: 123 · **Merged PRs**: 1405 · **Open PRs**: 63 · **Closed issues**: 608 · **Open issues**: 813 · **Commits**: 4057
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 2 | 12 | 0 | 2 | 2 |
-| last60d | 2026-11-01 | 4 | 27 | 24 | 5 | 10 | 38 |
-| 90d | 2026-10-02 | 4 | 38 | 29 | 10 | 24 | 54 |
-| last180d | 2026-07-04 | 5 | 65 | 45 | 19 | 56 | 84 |
-| 360d | 2026-01-05 | 13 | 191 | 51 | 77 | 175 | 209 |
-| last720d | 2025-01-10 | 32 | 478 | 61 | 227 | 450 | 522 |
-
-## Distribution status
-
-Reported by **9** distros on [repology.org](https://repology.org/project/mystmd). **2** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `1.12.0` | ⚠️ outdated |
+| 30d | 2026-12-02 | 0 | 2 | 12 | 0 | 4 | 2 |
+| last60d | 2026-11-02 | 4 | 27 | 24 | 4 | 12 | 38 |
+| 90d | 2026-10-03 | 4 | 38 | 29 | 10 | 25 | 54 |
+| last180d | 2026-07-05 | 5 | 65 | 45 | 19 | 58 | 84 |
+| 360d | 2026-01-06 | 13 | 190 | 51 | 75 | 177 | 209 |
+| last720d | 2025-01-11 | 31 | 476 | 61 | 224 | 447 | 515 |
 
 ## Improve this data
 
@@ -71,4 +63,4 @@ Install metadata for mystmd lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:32:50Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T08:03:20Z._
